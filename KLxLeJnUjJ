@@ -1,0 +1,13 @@
+```python
+import random
+
+num_list = [random.randint(1, 100) for _ in range(10)]
+sum_num = sum(num_list)
+max_num = max(num_list)
+min_num = min(num_list)
+
+print("Generated list:", num_list)
+print("Sum of the numbers:", sum_num)
+print("Maximum number:", max_num)
+print("Minimum number:", min_num)
+```
